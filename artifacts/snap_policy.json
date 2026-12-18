@@ -1,0 +1,11 @@
+{
+ "tau": 0.7,
+ "min_score": -0.2,
+ "snap": "nbest",
+ "nbest_margin": 0.5,
+ "lam": 5.0,
+ "selected_on": "split_v1 val_seen+val_unseen, mean U over L_train/L_full",
+ "val_mean_U": 0.3127,
+ "crossfit_heldout_mean_U": 0.2848,
+ "crossfit_heldout_mean_U_noop": 0.1921
+}

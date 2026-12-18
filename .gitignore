@@ -1,0 +1,31 @@
+# --- Dataset & assignment material: NEVER commit (declaration: dataset not shared) ---
+# reports-01/ = private: assessment PDF, dataset, working plan, form drafts
+reports-01/
+Dataset/
+*.jpg
+*.jpeg
+*.png
+!results/*.png
+lexicon.txt
+*.zip
+
+# --- Kaggle downloads (per-image preds; joined with labels during analysis) ---
+kaggle_outputs/
+
+# --- Training outputs ---
+checkpoints/
+outputs/
+wandb/
+*.safetensors
+*.bin
+*.pt
+
+# --- Python / tooling ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+kaggle.json
+.DS_Store

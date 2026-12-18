@@ -1,0 +1,2 @@
+02_zero_shot: python 3.13.16 | torch 2.11.0+cu130 | transformers 5.20.2 | GPU Tesla T4
+02_zero_shot: python 3.13.16 | torch 2.11.0+cu130 | transformers 5.20.2 | GPU Tesla T4

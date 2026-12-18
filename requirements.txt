@@ -1,0 +1,10 @@
+# Inference only: python predict.py --images <DIR> --lexicon <FILE> --out preds.csv
+# transformers is pinned to the version the models were trained and evaluated with
+# (Kaggle, 2026-12); 5.x changed where generation token ids live.
+torch>=2.4
+transformers==5.20.2
+huggingface_hub>=0.34
+numpy>=1.26
+pillow>=10
+opencv-python-headless>=4.9
+rapidfuzz>=3.9

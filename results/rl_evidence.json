@@ -1,0 +1,94 @@
+{
+ "decision_rule": "pass@k - greedy_acc >= 0.05 and mixed_frac >= 0.15 on the RL pool",
+ "reward": "v2",
+ "results": {
+  "qwen-ft": {
+   "train300": {
+    "n": 300,
+    "k": 8,
+    "greedy_acc": 0.8133,
+    "sample_acc": 0.7188,
+    "pass_at_k": 0.8867,
+    "mixed_frac": 0.5067,
+    "all_correct_frac": 0.46,
+    "any_dangerous": 0.2633,
+    "mean_reward": 0.1672,
+    "auroc_logprob": 0.9018,
+    "gap": 0.0733,
+    "passes_rule": true
+   },
+   "val_seen": {
+    "n": 414,
+    "k": 8,
+    "greedy_acc": 0.8213,
+    "sample_acc": 0.7141,
+    "pass_at_k": 0.8889,
+    "mixed_frac": 0.5459,
+    "all_correct_frac": 0.4227,
+    "any_dangerous": 0.2947,
+    "mean_reward": 0.2024,
+    "auroc_logprob": 0.9157,
+    "gap": 0.0676,
+    "passes_rule": true
+   },
+   "val_unseen": {
+    "n": 305,
+    "k": 8,
+    "greedy_acc": 0.2557,
+    "sample_acc": 0.2131,
+    "pass_at_k": 0.423,
+    "mixed_frac": 0.8361,
+    "all_correct_frac": 0.0656,
+    "any_dangerous": 0.5082,
+    "mean_reward": -0.9652,
+    "auroc_logprob": 0.7851,
+    "gap": 0.1672,
+    "passes_rule": true
+   }
+  },
+  "trocr-large-ft": {
+   "train300": {
+    "n": 300,
+    "k": 8,
+    "greedy_acc": 0.7767,
+    "sample_acc": 0.6921,
+    "pass_at_k": 0.8367,
+    "mixed_frac": 0.5267,
+    "all_correct_frac": 0.43,
+    "any_dangerous": 0.1867,
+    "mean_reward": 0.267,
+    "auroc_logprob": 0.8792,
+    "gap": 0.06,
+    "passes_rule": true
+   },
+   "val_seen": {
+    "n": 414,
+    "k": 8,
+    "greedy_acc": 0.7826,
+    "sample_acc": 0.7123,
+    "pass_at_k": 0.8671,
+    "mixed_frac": 0.4783,
+    "all_correct_frac": 0.471,
+    "any_dangerous": 0.1643,
+    "mean_reward": 0.3273,
+    "auroc_logprob": 0.8826,
+    "gap": 0.0845,
+    "passes_rule": true
+   },
+   "val_unseen": {
+    "n": 305,
+    "k": 8,
+    "greedy_acc": 0.4721,
+    "sample_acc": 0.3537,
+    "pass_at_k": 0.6033,
+    "mixed_frac": 0.777,
+    "all_correct_frac": 0.118,
+    "any_dangerous": 0.2131,
+    "mean_reward": -0.1665,
+    "auroc_logprob": 0.8224,
+    "gap": 0.1311,
+    "passes_rule": true
+   }
+  }
+ }
+}

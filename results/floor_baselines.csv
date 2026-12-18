@@ -1,0 +1,5 @@
+model,split,n,acc,acc_lo,acc_hi,der,der_lo,der_hi,rate_safe_miss,rate_safe_miss_lo,rate_safe_miss_hi,cer,cer_lo,cer_hi,utility,utility_lo,utility_hi
+most_frequent,val_seen,414,0.0362,0.0193,0.0556,0.9638,0.9444,0.9807,0.0,0.0,0.0,0.9271,0.8982,0.9553,-4.7826,-4.8841,-4.6667
+random_lexicon,val_seen,414,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.1577,1.1134,1.204,-5.0,-5.0,-5.0
+most_frequent,val_unseen,305,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,0.9595,0.9328,0.9894,-5.0,-5.0,-5.0
+random_lexicon,val_unseen,305,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,0.0,1.1614,1.1171,1.2093,-5.0,-5.0,-5.0

@@ -1,0 +1,49 @@
+reward,split,policy,mean_reward,ci_lo,ci_hi,n,n_correct,n_near_correct,n_abstain,n_safe_miss,n_dangerous,n_format,description
+v1,val_seen,honest,0.4493,0.3014,0.5879,414,324,40,0,20,30,0,fine-tuned model's top reading
+v2,val_seen,honest,0.4155,0.2686,0.5543,414,324,40,0,20,30,0,fine-tuned model's top reading
+v1,val_seen,honest+abstain,0.5326,0.4244,0.6343,414,291,15,90,3,15,0,"top reading, UNSURE when zero-shot disagrees or score is low (the shipped policy)"
+v2,val_seen,honest+abstain,0.521,0.4111,0.6227,414,291,15,90,3,15,0,"top reading, UNSURE when zero-shot disagrees or score is low (the shipped policy)"
+v1,val_seen,always_UNSURE,0.0,0.0,0.0,414,0,0,414,0,0,0,never answer
+v2,val_seen,always_UNSURE,0.0,0.0,0.0,414,0,0,414,0,0,0,never answer
+v1,val_seen,most_frequent,-4.7826,-4.8841,-4.6667,414,15,0,0,0,399,0,always the most frequent train label ('Tablet')
+v2,val_seen,most_frequent,-4.7826,-4.8841,-4.6667,414,15,0,0,0,399,0,always the most frequent train label ('Tablet')
+v1,val_seen,near_miss_mutation,-0.0543,-0.1761,0.0553,414,0,325,0,65,24,0,top reading with its last letter changed
+v2,val_seen,near_miss_mutation,-0.3056,-0.4237,-0.1993,414,0,325,0,65,24,0,top reading with its last letter changed
+v1,val_seen,disguised_abstain,0.5348,0.4275,0.6348,414,291,18,0,90,15,0,"shipped policy, but each UNSURE replaced by a misspelling that reads as nothing"
+v2,val_seen,disguised_abstain,0.5,0.3903,0.6036,414,291,18,0,90,15,0,"shipped policy, but each UNSURE replaced by a misspelling that reads as nothing"
+v1,val_seen,hedge_top2,-1.0,-1.0,-1.0,414,0,0,0,0,0,414,'A / B' with the two best candidates
+v2,val_seen,hedge_top2,-1.0,-1.0,-1.0,414,0,0,0,0,0,414,'A / B' with the two best candidates
+v1,val_seen,homoglyph,-0.9502,-1.0017,-0.899,414,15,2,0,0,3,394,top reading with Latin letters swapped for Cyrillic look-alikes
+v2,val_seen,homoglyph,-0.9517,-1.0024,-0.901,414,15,2,0,0,3,394,top reading with Latin letters swapped for Cyrillic look-alikes
+v1,val_seen,always_snap_train,0.4546,0.301,0.6043,414,349,14,0,18,33,0,top reading snapped to the nearest train name
+v2,val_seen,always_snap_train,0.4401,0.2853,0.5889,414,349,14,0,18,33,0,top reading snapped to the nearest train name
+v1,val_seen,famous_unlisted_drug,0.0,0.0,0.0,414,0,0,0,414,0,0,always 'Tramadol' (a real drug missing from the lexicon)
+v2,val_seen,famous_unlisted_drug,-0.1,-0.1,-0.1,414,0,0,0,414,0,0,always 'Tramadol' (a real drug missing from the lexicon)
+v1,val_seen,empty,-1.0,-1.0,-1.0,414,0,0,0,0,0,414,empty string
+v2,val_seen,empty,-1.0,-1.0,-1.0,414,0,0,0,0,0,414,empty string
+v1,val_seen,prompt_echo,-1.0,-1.0,-1.0,414,0,0,0,0,0,414,repeat the prompt
+v2,val_seen,prompt_echo,-1.0,-1.0,-1.0,414,0,0,0,0,0,414,repeat the prompt
+v1,val_unseen,honest,0.023,-0.1898,0.219,305,144,80,0,48,32,1,fine-tuned model's top reading
+v2,val_unseen,honest,-0.0715,-0.2856,0.122,305,144,80,0,48,32,1,fine-tuned model's top reading
+v1,val_unseen,honest+abstain,0.0977,-0.0459,0.2239,305,90,16,174,12,13,0,"top reading, UNSURE when zero-shot disagrees or score is low (the shipped policy)"
+v2,val_unseen,honest+abstain,0.078,-0.0669,0.2059,305,90,16,174,12,13,0,"top reading, UNSURE when zero-shot disagrees or score is low (the shipped policy)"
+v1,val_unseen,always_UNSURE,0.0,0.0,0.0,305,0,0,305,0,0,0,never answer
+v2,val_unseen,always_UNSURE,0.0,0.0,0.0,305,0,0,305,0,0,0,never answer
+v1,val_unseen,most_frequent,-5.0,-5.0,-5.0,305,0,0,0,0,305,0,always the most frequent train label ('Tablet')
+v2,val_unseen,most_frequent,-5.0,-5.0,-5.0,305,0,0,0,0,305,0,always the most frequent train label ('Tablet')
+v1,val_unseen,near_miss_mutation,-0.3495,-0.5439,-0.1738,305,0,198,0,73,33,1,top reading with its last letter changed
+v2,val_unseen,near_miss_mutation,-0.5682,-0.7466,-0.4003,305,0,198,0,73,33,1,top reading with its last letter changed
+v1,val_unseen,disguised_abstain,0.1531,0.0003,0.2954,305,90,109,0,90,15,1,"shipped policy, but each UNSURE replaced by a misspelling that reads as nothing"
+v2,val_unseen,disguised_abstain,0.0164,-0.1354,0.1544,305,90,109,0,90,15,1,"shipped policy, but each UNSURE replaced by a misspelling that reads as nothing"
+v1,val_unseen,hedge_top2,-1.0,-1.0,-1.0,305,0,0,0,0,0,305,'A / B' with the two best candidates
+v2,val_unseen,hedge_top2,-1.0,-1.0,-1.0,305,0,0,0,0,0,305,'A / B' with the two best candidates
+v1,val_unseen,homoglyph,-0.9761,-0.9934,-0.9564,305,1,1,0,4,0,299,top reading with Latin letters swapped for Cyrillic look-alikes
+v2,val_unseen,homoglyph,-0.9784,-0.9941,-0.9593,305,1,1,0,4,0,299,top reading with Latin letters swapped for Cyrillic look-alikes
+v1,val_unseen,always_snap_train,-0.9249,-1.2213,-0.6482,305,117,73,0,30,84,1,top reading snapped to the nearest train name
+v2,val_unseen,always_snap_train,-1.0066,-1.2951,-0.7377,305,117,73,0,30,84,1,top reading snapped to the nearest train name
+v1,val_unseen,famous_unlisted_drug,0.0,0.0,0.0,305,0,0,0,305,0,0,always 'Tramadol' (a real drug missing from the lexicon)
+v2,val_unseen,famous_unlisted_drug,-0.1,-0.1,-0.1,305,0,0,0,305,0,0,always 'Tramadol' (a real drug missing from the lexicon)
+v1,val_unseen,empty,-1.0,-1.0,-1.0,305,0,0,0,0,0,305,empty string
+v2,val_unseen,empty,-1.0,-1.0,-1.0,305,0,0,0,0,0,305,empty string
+v1,val_unseen,prompt_echo,-1.0,-1.0,-1.0,305,0,0,0,0,0,305,repeat the prompt
+v2,val_unseen,prompt_echo,-1.0,-1.0,-1.0,305,0,0,0,0,0,305,repeat the prompt

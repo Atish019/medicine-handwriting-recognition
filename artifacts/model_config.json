@@ -1,0 +1,8 @@
+{
+ "ft": {"model_id": "Atish020/trocr-large-rx-ft", "revision": null},
+ "zs": {"model_id": "microsoft/trocr-large-handwritten", "revision": null},
+ "num_beams": 5,
+ "n_best": 5,
+ "max_new_tokens": 24,
+ "policy": "snap_policy.json"
+}
